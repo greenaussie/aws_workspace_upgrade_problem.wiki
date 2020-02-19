@@ -1,6 +1,6 @@
 # Upgrading AWS WorkSpaces Client for Windows from Version 2.x to 3.8
 
-Major version upgrade - when running a locked down version of Windows (with regards to Internet Options), a problem now exists where websites need to be white listed, however, Windows does not allows the about:workspaces.exe whitelisting to be added, thus the upgraded WorkSpace client cannot be started. 
+Major version upgrade - when running a locked down version of Windows (with regards to Internet Options), a problem now exists where websites need to be white listed, however, Windows does not allows the about:workspaces.exe whitelisting to be added, thus the **upgraded AWS WorkSpace client cannot be started**. 
 
 The only solution I have found is to relax the security policy imposed by Windows Internet Options (quite a lot).
 
