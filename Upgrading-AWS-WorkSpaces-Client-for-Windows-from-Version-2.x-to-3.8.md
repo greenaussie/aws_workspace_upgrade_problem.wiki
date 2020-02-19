@@ -8,6 +8,6 @@ This first animated gif shows the upgrade process and the first start up:
 
 ![Part 1](https://github.com/greenaussie/aws_workspace_upgrade_problem/blob/master/animated_gifs/amazon-workspaces-client-upgrade-ux-2020-02-19-part-1.gif)
 
-This second animated gif shows it is not possible to add one of the items which needs to be whitelisted, thus the client cannot be started.
+This second animated gif shows that at least three white listings need to be added for the Windows Client to start.
 
 ![Part 2](https://github.com/greenaussie/aws_workspace_upgrade_problem/blob/master/animated_gifs/amazon-workspaces-client-upgrade-ux-2020-02-19-part-2.gif)
