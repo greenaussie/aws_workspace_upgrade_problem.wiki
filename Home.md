@@ -1,1 +1,1 @@
-[Upgrading AWS WorkSpaces Client for Windows from Version 2.x to 3.8]()
+[Upgrading AWS WorkSpaces Client for Windows from Version 2.x to 3.8](Upgrading AWS WorkSpaces Client for Windows from Version 2.x to 3.8)
